@@ -1,7 +1,7 @@
 # プライバシーポリシー / Privacy Policy
 
-**最終更新日：2026年7月18日**
-**Last Updated: July 18, 2026**
+**最終更新日：2026年7月31日**
+**Last Updated: July 31, 2026**
 
 本プライバシーポリシーは、スマートフォン向けアプリ「Paletta: Color Region Puzzle」（以下「本アプリ」といいます）における、利用者情報の取り扱いについて説明するものです。
 
@@ -13,27 +13,27 @@ This Privacy Policy explains how user information is handled in the smartphone a
 
 また、本アプリには会員登録やログイン機能はありません。
 
-ただし、本アプリが利用する第三者サービスが、第3項に記載する情報を収集または処理する場合があります。
-
-The developer does not directly collect personal information such as your name, email address, or phone number through the App.
+The developer does not directly collect any personally identifiable information, such as name, email address, or phone number, through the App.
 
 The App also has no account registration or login function.
 
-However, third-party services used by the App may collect or process certain information as described in Section 3.
-
 ## 2. 端末内に保存される情報 / Information Stored on Your Device
 
-本アプリは、問題のクリア状況や各種設定など、本アプリの機能を提供するために必要な情報を利用者の端末内に保存します。
+本アプリは、本アプリの機能を提供するために必要な情報を利用者の端末内に保存します。
 
-これらの情報は、開発者が管理するサーバーには送信されません。端末内に保存された情報は、原則として本アプリをアンインストールすることで削除されます。
+利用状況分析を許可している場合は、アプリの設定および利用状況に関する情報が、後述するGoogle Analytics for Firebaseへ送信されます。その他の端末内データは、開発者が管理するサーバーには送信されません。
+
+端末内の情報は、原則として本アプリをアンインストールすることで削除されます。
 
 ただし、端末のバックアップ設定によっては、Androidのバックアップ機能を通じて、これらの情報がバックアップおよび復元される場合があります。
 
 また、広告削除機能の購入履歴および購入状態は、Google Playのシステムによって管理されます。
 
-The App stores information on your device that is necessary to provide its functions, such as puzzle completion status and various settings.
+The App stores information on your device as necessary to provide its functions.
 
-This information is not sent to any server managed by the developer. Information stored on your device is generally deleted when you uninstall the App.
+If usage analytics is enabled, information about app settings and usage is sent to Google Analytics for Firebase as described below. Other data stored on your device is not sent to servers managed by the developer.
+
+Information stored on your device is generally deleted when you uninstall the App.
 
 However, depending on your device's backup settings, this information may be backed up and restored through Android's backup function.
 
@@ -41,19 +41,19 @@ In addition, the purchase history and purchase status for the ad-removal feature
 
 ## 3. 第三者サービスの利用 / Use of Third-Party Services
 
-本アプリでは、広告配信およびアプリ内購入の処理のため、以下の第三者サービスを利用しています。
+本アプリでは、利用状況分析、広告配信およびアプリ内購入の処理のため、以下の第三者サービスを利用しています。
 
-これらのサービスは、各社のプライバシーポリシーに基づき、広告IDなどのデバイス識別子、アプリの利用状況その他の情報を収集または処理する場合があります。
+これらのサービスは、各社のプライバシーポリシーに基づき、広告IDなどのデバイス識別子、アプリの利用状況その他の情報を収集または処理する場合があります。これらのサービスへ送信されるデータは、暗号化された通信を使用して送信されます。
 
-The App uses the following third-party services for ad delivery and to process in-app purchases.
+The App uses the following third-party services for usage analytics, ad delivery, and in-app purchase processing.
 
-These services may collect or process device identifiers such as advertising IDs, app usage information, and other data in accordance with each company's privacy policy.
+These services may collect or process device identifiers such as advertising IDs, app usage information, and other data in accordance with each company's privacy policy. Data sent to these services is encrypted in transit.
 
 ### Google AdMob（広告配信）/ Google AdMob (Ad Delivery)
 
 本アプリは、広告を配信するためにGoogle AdMobを使用しています。
 
-Google AdMobは、広告の表示、広告配信の最適化、広告効果の測定などのために、広告IDなどのデバイス識別子や利用状況に関する情報を収集する場合があります。
+Google AdMobは、広告の表示、広告配信の最適化、広告効果の測定、不正行為の防止などのために、IPアドレスから推定されるおおよその現在地、広告IDなどのデバイス識別子、アプリの操作情報および診断情報を収集または共有する場合があります。
 
 詳細については、Googleのプライバシーポリシーをご確認ください。
 
@@ -61,9 +61,43 @@ https://policies.google.com/privacy
 
 The App uses Google AdMob to deliver advertisements.
 
-Google AdMob may collect device identifiers such as advertising IDs and usage information in order to display ads, optimize ad delivery, and measure ad performance.
+Google AdMob may collect or share approximate location inferred from IP addresses, device identifiers such as advertising IDs, app interaction information, and diagnostic information to display and optimize ads, measure ad performance, and prevent fraud.
 
 For more information, please review Google's Privacy Policy.
+
+https://policies.google.com/privacy
+
+### Google Analytics for Firebase（利用状況分析）/ Google Analytics for Firebase (Usage Analytics)
+
+本アプリは、アプリの利用状況を分析し、機能および操作性を改善するため、Google Analytics for Firebaseを使用します。利用状況分析が有効な場合、次の情報を収集します。
+
+* アプリの操作および利用状況（問題のプレイ状況、画面操作、ヒントやチュートリアルの利用など）
+* テーマ、効果音、バイブなどのアプリ内設定
+* アプリのバージョン、端末区分、OSなどの一般的な情報
+* App Instance IDなどの端末識別子および国・都道府県または州程度の概算地域
+
+本アプリは、氏名、メールアドレスなど、利用者を直接特定する情報をAnalyticsへ送信しません。AdMobによる広告配信のための処理は、Analyticsとは別に行われます。
+
+Google Analyticsで収集し、分析のために保存したデータには、約2か月の保持期間を設定しています。保持期間を経過したデータは削除します。データへのアクセスは開発者に限定されます。
+
+設定画面の「利用状況データの送信」をオフにすると、今後のAnalytics収集を停止できます。停止前に送信済みのデータは個別には削除されず、設定した保持期間に従って削除されます。
+
+The App uses Google Analytics for Firebase to analyze app usage and improve its features and usability. When usage analytics is enabled, the App collects:
+
+* App interactions and usage, such as puzzle play, screen interactions, and use of hints and tutorials
+* In-app settings such as theme, sound effects, and vibration
+* General information such as app version, device category, and operating system
+* Device or other identifiers such as the App Instance ID, and approximate location at the country and state or prefecture level
+
+The App does not send information that directly identifies you, such as your name or email address, to Analytics. Processing performed by AdMob for ad delivery is handled separately from Analytics.
+
+Data collected through Google Analytics and stored for analysis is subject to a retention period of approximately two months. Data is deleted after the retention period expires. Access to the data is limited to the developer.
+
+You can stop future Analytics collection by turning off “Share usage data” in Settings. Data already sent is not deleted individually and remains subject to the configured retention periods.
+
+For more information:
+
+https://firebase.google.com/support/privacy
 
 https://policies.google.com/privacy
 
@@ -71,9 +105,7 @@ https://policies.google.com/privacy
 
 本アプリの広告削除機能に関する購入処理は、Google Playの課金システムを通じて行われます。
 
-クレジットカード番号などの決済手段に関する情報はGoogleによって管理され、開発者が直接取得または保有することはありません。
-
-本アプリは、広告削除機能を提供するために、Google Playから購入状態に関する情報を取得する場合があります。
+クレジットカード番号などの決済情報はGoogleによって管理され、開発者が取得または保有することはありません。
 
 詳細については、Googleのプライバシーポリシーをご確認ください。
 
@@ -81,9 +113,7 @@ https://policies.google.com/privacy
 
 Purchases related to the App's ad-removal feature are processed through the Google Play billing system.
 
-Payment method information, such as credit card numbers, is managed by Google and is not directly obtained or stored by the developer.
-
-The App may receive information about purchase status from Google Play in order to provide the ad-removal feature.
+Payment information, such as credit card numbers, is managed by Google and is never obtained or held by the developer.
 
 For more information, please review Google's Privacy Policy.
 
@@ -94,16 +124,24 @@ https://policies.google.com/privacy
 本アプリでは、第三者サービスを以下の目的で利用します。
 
 * 広告の表示、配信の最適化および効果測定
+* アプリの利用状況の分析および機能・操作性の改善
 * 広告削除機能に関するアプリ内購入の決済処理
 * 購入済み状態の確認および復元
 
 The App uses third-party services for the following purposes:
 
 * Displaying ads, optimizing ad delivery, and measuring ad performance
+* Analyzing app usage and improving features and usability
 * Processing payments for in-app purchases related to the ad-removal feature
 * Verifying and restoring purchase status
 
-## 5. 広告のパーソナライズについて / About Ad Personalization
+## 5. 同意とプライバシーの選択 / Consent and Privacy Choices
+
+本アプリは、Google User Messaging Platform（UMP）を使用し、利用者の地域と適用される要件に応じて、広告およびAnalyticsに関する同意またはプライバシーの選択を表示します。必要な選択が確定する前は、Analytics収集および広告リクエストを開始しません。地域や選択内容によっては、設定画面に「プライバシーの選択」が表示され、後から内容を確認または変更できます。
+
+The App uses Google's User Messaging Platform (UMP) to present consent or privacy choices for ads and Analytics when required based on the user's region and applicable requirements. Analytics collection and ad requests do not begin before the required choices are resolved. Depending on the region and choices, a “Privacy choices” item is shown in Settings so that the choices can be reviewed or changed later.
+
+## 6. 広告のパーソナライズについて / About Ad Personalization
 
 利用者は、Googleの広告設定または端末の設定から、広告のパーソナライズに関する設定を変更できる場合があります。
 
@@ -117,23 +155,23 @@ For more information, please visit Google's Ads Settings page.
 
 https://adssettings.google.com
 
-## 6. お子様のプライバシーについて / Children's Privacy
+## 7. お子様のプライバシーについて / Children's Privacy
 
-本アプリは、13歳未満の子どもを対象として提供されるものではありません。
+本アプリは、13歳未満の子どもを主な対象として設計されたものではありません。
 
 開発者は、13歳未満の子どもから個人情報を故意に収集することはありません。
 
-The App is not directed to children under the age of 13.
+The App is not primarily designed for children under the age of 13.
 
 The developer does not knowingly collect personal information from children under the age of 13.
 
-## 7. 情報セキュリティ / Information Security
+## 8. 情報セキュリティ / Information Security
 
 開発者は、取り扱う情報の性質に応じて、合理的な範囲で適切な安全管理に努めます。
 
 The developer strives to maintain appropriate and reasonable safeguards for the information it handles, in accordance with the nature of that information.
 
-## 8. プライバシーポリシーの変更 / Changes to This Privacy Policy
+## 9. プライバシーポリシーの変更 / Changes to This Privacy Policy
 
 本プライバシーポリシーは、法令、第三者サービスの仕様または本アプリの機能の変更などに伴い、必要に応じて改定することがあります。
 
@@ -147,7 +185,7 @@ If there are any material changes, we will notify users by posting the update on
 
 The revised Privacy Policy takes effect as soon as it is posted on this page.
 
-## 9. お問い合わせ / Contact Us
+## 10. お問い合わせ / Contact Us
 
 本プライバシーポリシーに関するお問い合わせは、以下の連絡先までお願いいたします。
 
